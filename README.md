@@ -1,16 +1,11 @@
-## Hi there 👋
-
-<!--
-**DRISYA-PK/DRISYA-PK** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+👋 Hi, I’m jithin
+👀 A passionate Full Stack Developer in the making, eager to build cool stuff and solve real-world problems with code.
+🌱 I’m currently learning Full Stack Development, with a growing interest in AI and machine learning.
+💞️ I’m looking to collaborate on web apps, APIs, open source projects and any thing related to coding.
+📚 Always exploring new technologies and improving my skills
+📫 How to reach me
+📧 Email: drisyapk68@gmail.com
+💼 LinkedIn: https://www.linkedin.com/in/drisyapk68/
+💬 Feel free to reach out — I'm always happy to chat about tech or collab on something cool!
+🌍 Based in India | 🌐 Always online to connect & collaborate
+⚡ Fun fact: I write code like I make my coffee — strong, efficient, and with just enough creativity to keep it exciting! ☕
